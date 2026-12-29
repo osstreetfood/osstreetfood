@@ -1,0 +1,5 @@
+# Alla sökmotorer och AI-tjänster är välkomna.
+User-agent: *
+Allow: /
+
+Sitemap: https://osstreetfood.se/sitemap.xml
